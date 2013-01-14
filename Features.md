@@ -21,6 +21,6 @@ We are on the index.html, when searcher presses the show-list button, gets redir
 
 User wants to search ruby speakers
 
-User wants to dislay a certain profile
+User wants to display a certain profile
 
 User creates a new profile
