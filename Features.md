@@ -19,8 +19,8 @@ We are on the index.html, when searcher presses the show-list button, gets redir
 
 -> We are on the the all_speakerinnen.html and the speakerinnen are sorted by new date.
 
-#User wants to search ruby speakers
+User wants to search ruby speakers
 
-#User wants to dislay a certain profile
+User wants to dislay a certain profile
 
-#User creates a new profile
+User creates a new profile
