@@ -1,9 +1,9 @@
-firstname = string
-lastname = string
-email = string
-bio = text
-themes = string
-languages = string
-city = string (optional)
-twitter = string (optional)
+firstname = string  
+lastname = string  
+email = string  
+bio = text  
+topics = string  
+languages = string  
+city = string (optional)  
+twitter = string (optional)  
 pictures = string
