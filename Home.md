@@ -3,7 +3,7 @@
 **Links:** 
 
 heroku:
-http://nameless-cove-8935.herokuapp.com
+http://speakerinnen-liste.herokuapp.com
 
 mockup:
 https://moqups.com/tyranja/PXFeh5CZ
