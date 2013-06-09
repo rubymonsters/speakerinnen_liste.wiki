@@ -1,10 +1,10 @@
-Introduction
+### Introduction
 
 SpeakerInnen is an international bilingual social network for tech-y event organizers and female speakers. 
 
 Taglines we’re playing with include “Organizers, meet your speakers” and “spread the word”.
 
-Our Philosophy
+### Our Philosophy
 
 We believe that female speakers should be easier to find for tech-y event organizers.
 
@@ -12,7 +12,7 @@ We believe that event organizers should have the best speakers at their events, 
 
 We believe in collaboration and not competition, so we encourage our speakers and event organizers to support each other and help speakers speak better.
 
-Target market
+### Target market
 
 We have two target markets: speakers and event organizers. 
 
@@ -24,11 +24,11 @@ Once we build momentum within the RoR community, we would reach out to other gro
 
 Once we have 30-50 speakers on our site, we’ll be targeting tech-y event/conference organizers in tech-y industries, which means programming but also digital media, social media, user experience, and other digital / web awesomeness.
 
-Current goals for the website
+### Current goals for the website
 
 The website aims to get at least 30-50 speakers to sign up as speakers and to get event organizers to contact 3-5 speakers for their event.
 
-Special Features to be designed
+### Special Features to be designed
 
 Gallery of speakers
 Search function whose design explains how to use the search 
@@ -37,7 +37,7 @@ Our audience will access the site with phones, tablets, laptops, so the design s
 
 
 
-Design wants
+### Design wants
 
 We’re set on a clean design with a mostly white background and a bold use of at most two colors.
 
@@ -53,7 +53,7 @@ https://www.socialtext.net/speakers/index.cgi
 We like this font http://www.whatfontis.com/LOSTTYPE_Cubano-Regular.font
 because it’s bold, clean, fresh, strong, and as it is used on the Mobile Mobile site at http://www.mmconf.com/, it’s got a hand-printed look to it
 
-Mascots?
+### Mascots?
 
 One idea for making the site more fun and quirky is to have a hand-drawn mascot of sorts, like the pirate for http://arrrrcamp.be/ or the little foxes from Why: http://mislav.uniqpath.com/poignant-guide/
 
@@ -63,7 +63,7 @@ We are open to other mascots ideas.
 The other idea is to not have a mascot and have a design that draws attention to the speaker photos themselves. Some ideas we had for this were to frame each speaker photo in a circle of Hollywood-style bright lights, add a moustache to everyone’s photo, add a cartoon-ish superhero body under everyone’s photo, or have all the photos show up on one big overarching design theme like here: http://blog.railsberry.com/index.php/2013/04/16/8-speakers/
 Again, we are open to other ideas to draw attention to the photos.
 
-We like these websites
+### We like these websites
 
 http://www.railsberry.com/
 because it’s hand-drawn, fun, and not boxy
@@ -77,11 +77,11 @@ because of the drawings on the different pages
 http://www.mmconf.com/
 because the design is memorable but not distracting from the content, the hand-made look that’s still professional, it’s quirky but not cute
 
-What we don’t want
+### What we don’t want
 
 Please no pink, no cupcakes, no hearts, no cocktails, no boxes, no lipstick
 
 
-Conclusion
+### Conclusion
 
 We would like to have 2-3 layout ideas for the homepage and 2-3 mascots/drawings for Monday. 
