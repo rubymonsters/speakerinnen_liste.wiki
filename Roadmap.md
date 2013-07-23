@@ -6,7 +6,7 @@ The planned road map for SpeakerInnen is divided in two:
 
 We want to release a minimum viable product, which means we want to release SpeakerInnen with the minimum amount of features, so that we can get feedback from speakers and conference organizers. We will integrate their feedback into the second release.
 
-This is a beta release to the Ruby on Rails community.
+This is a beta release to the Ruby on Rails community either the last weekend of July at RailsCamp in Cologne or in mid-August as part of the Eurucamp in Berlin.
 
 **Public release**
 
