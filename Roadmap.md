@@ -21,21 +21,22 @@ The following objectives need to be done for the beta release:
 Objectives
 
 * Decide who will be in charge of the contact email when people email us 
-* Style and recode navigation bar
-* Decide the footer's content and architecture
+* Style and recode navigation [bar](https://github.com/rubymonsters/speakerinnen_liste/issues/93)
+* Decide the footer's [content](https://github.com/rubymonsters/speakerinnen_liste/issues/77) and [architecture](https://github.com/rubymonsters/speakerinnen_liste/issues/94)
 * Style and recode footer
 * Style profile page and edit profile page
-* Style alert and flash messages
-* Write English text using locales and semantic keys
-* Test 
-* Deploy
+* Style alert and [flash](https://github.com/rubymonsters/speakerinnen_liste/issues/96) messages
+* Style profiles [gallery](https://github.com/rubymonsters/speakerinnen_liste/issues/70)
+* Write English [text](https://github.com/rubymonsters/speakerinnen_liste/issues/99) using locales and semantic keys
+* [Test](https://github.com/rubymonsters/speakerinnen_liste/issues/100)
+* [Deploy](https://github.com/rubymonsters/speakerinnen_liste/issues/65)
 
 ##Public release
 
 The following objectives are being considered for the public release:
 
-* Write German text using locales
+* Write [German](https://github.com/rubymonsters/speakerinnen_liste/issues/67) text using locales
 * Add FAQ page, collated from beta release
-* Integrate with Twitter
-* Separate landing page for speakers? 
+* Integrate with [Twitter](https://github.com/rubymonsters/speakerinnen_liste/issues/44)
+* Separate landing [page](https://github.com/rubymonsters/speakerinnen_liste/issues/87) for speakers? 
 * Add speaker-to-speaker mentoring function?
