@@ -20,20 +20,20 @@ The following objectives need to be done for the beta release:
 
 Objectives
 
-Decide who will be in charge of the contact email when people email us 
-Style and recode navigation bar
-Decide the footer's content and architecture
-Style and recode footer
-Style profile page and edit profile page
-Style alert and flash messages
-Write English text using locales and semantic keys
-Test 
-Deploy
+* Decide who will be in charge of the contact email when people email us 
+* Style and recode navigation bar
+* Decide the footer's content and architecture
+* Style and recode footer
+* Style profile page and edit profile page
+* Style alert and flash messages
+* Write English text using locales and semantic keys
+* Test 
+* Deploy
 
 #Public release
 
-Write German text using locales
-Add FAQ page, collated from beta release
-Integrate with Twitter
-Separate landing page for speakers? 
-Add speaker-to-speaker mentoring function?
+* Write German text using locales
+* Add FAQ page, collated from beta release
+* Integrate with Twitter
+* Separate landing page for speakers? 
+* Add speaker-to-speaker mentoring function?
