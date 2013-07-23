@@ -1,4 +1,4 @@
-#Overview
+##Overview
 
 The planned road map for SpeakerInnen is divided in two:
 
@@ -14,7 +14,7 @@ In addition to extending the product's capabilities, we will also incorporate fe
 
 This is a release to the public at large. 
 
-#Beta release
+##Beta release
 
 The following objectives need to be done for the beta release:
 
@@ -30,7 +30,9 @@ Objectives
 * Test 
 * Deploy
 
-#Public release
+##Public release
+
+The following objectives are being considered for the public release:
 
 * Write German text using locales
 * Add FAQ page, collated from beta release
