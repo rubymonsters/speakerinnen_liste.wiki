@@ -23,7 +23,7 @@ Objectives
 * Decide who will be in charge of the contact email when people email us 
 * Style and recode navigation [bar](https://github.com/rubymonsters/speakerinnen_liste/issues/93)
 * Decide the footer's [content](https://github.com/rubymonsters/speakerinnen_liste/issues/77) and [architecture](https://github.com/rubymonsters/speakerinnen_liste/issues/94)
-* Style and recode footer
+* Style and recode footer to include Legal Details, Who made this?, What is SpeakerInnen?, Contact Us as links to separate pages
 * Style profile page and edit profile page
 * Style alert and [flash](https://github.com/rubymonsters/speakerinnen_liste/issues/96) messages
 * Style profiles [gallery](https://github.com/rubymonsters/speakerinnen_liste/issues/70)
