@@ -29,6 +29,7 @@ Objectives
 * Write English [text](https://github.com/rubymonsters/speakerinnen_liste/issues/99) using locales and semantic keys
 * [Test](https://github.com/rubymonsters/speakerinnen_liste/issues/100) contact form
 * [Deploy](https://github.com/rubymonsters/speakerinnen_liste/issues/65)
+* Integrate Twitter login
 
 ##Public release
 
