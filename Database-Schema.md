@@ -1,1 +1,1 @@
-test
+![Speakerinnen Database Schema](https://cloud.githubusercontent.com/assets/2119496/3363014/a0a2a2de-fb0f-11e3-90b8-5f9ccc700264.jpg)
