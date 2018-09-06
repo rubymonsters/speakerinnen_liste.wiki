@@ -1,1 +1,2 @@
-![Speakerinnen Database Schema](https://cloud.githubusercontent.com/assets/2119496/3363014/a0a2a2de-fb0f-11e3-90b8-5f9ccc700264.jpg)
+![Speakerinnen Database Schema](https://user-images.githubusercontent.com/1218914/43900439-368fa600-9be5-11e8-8f9c-d209784de1ef.jpg)
+
