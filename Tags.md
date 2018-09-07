@@ -31,7 +31,8 @@ ActsAsTaggableOn::Tag.class_eval do
 ```
 
 **Tagcloud:**
-
+- in the tagcloud we only show 200 tags at once
+- either just tags in the locale language scope or without language scope depending on the users settings
 
 ```
 @tags_most_used_200 = 
