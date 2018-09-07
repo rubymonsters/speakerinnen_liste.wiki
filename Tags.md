@@ -9,26 +9,37 @@ We are using the gem 'acts-as-taggable-on' https://github.com/mbleigh/acts-as-ta
 - tags can `have_many` `locale_languages`
 - we use the association to the `local_languages` to filter the tag clouds thought languages
 
+```
+ActsAsTaggableOn::Tag.class_eval do
+  has_and_belongs_to_many :categories
+  has_many :profiles
+  has_many :tags_locale_languages
+  has_many :locale_languages, through: :tags_locale_languages
+```
+
+
+
 **Profile:**
 
 - all topics in the current locale and all topics without any language associated are shown in the profile show view ( profiles_controller.rb ) and profile index view ( profiles_helper.rb )
 
 ```
-  @topics = []
-    @topics << @profile.topics.with_language(I18n.locale)
-    @topics << @profile.topics.without_language
-    @topics = @topics.flatten.uniq
+@topics = []
+@topics << @profile.topics.with_language(I18n.locale)
+@topics << @profile.topics.without_language
+@topics = @topics.flatten.uniq
 ```
 
 **Tagcloud:**
 
 
 ```
-@tags_most_used_200 = if params[:all_lang]
-                            ActsAsTaggableOn::Tag.with_published_profile.most_used(200)
-                          else
-                        ActsAsTaggableOn::Tag.with_published_profile.with_language(I18n.locale).most_used(200)
-                          end
+@tags_most_used_200 = 
+if params[:all_lang]
+  ActsAsTaggableOn::Tag.with_published_profile.most_used(200)
+else
+  ActsAsTaggableOn::Tag.with_published_profile.with_language(I18n.locale).most_used(200)
+end
 ```
 
 
@@ -36,11 +47,3 @@ We are using the gem 'acts-as-taggable-on' https://github.com/mbleigh/acts-as-ta
 
 
 
-```
-ActsAsTaggableOn::Tag.class_eval do
-  has_and_belongs_to_many :categories
-  has_many :profiles
-  has_many :tags_locale_languages
-  has_many :tag_languages #looks like this is not longer used, can we delete it?
-  has_many :locale_languages, through: :tags_locale_languages
-```
