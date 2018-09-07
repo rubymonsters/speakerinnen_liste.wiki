@@ -4,7 +4,6 @@ We are using the gem 'acts-as-taggable-on' https://github.com/mbleigh/acts-as-ta
 - users add tags themselves
 - admins add the associated language to the tags
 - admins assign tags to one or more than one `category`
-
 - `user.topic_list` -> show all the tags a user has added
 - we have at the moment more than 7.500 tags
 - tags can `have_many` `categories`
