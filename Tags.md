@@ -44,7 +44,13 @@ else
 end
 ```
 
+profile/show/index.html.erb:
+```
+<% if params[:category_id] %> <%# when in categories scope %>
+ <%= render partial: 'profiles/tag' %>`
+```
 
+`<%= render partial: 'tag_cloud' unless params[:category_id] %>`
 
 
 
