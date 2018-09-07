@@ -22,7 +22,16 @@ We are using the gem 'acts-as-taggable-on' https://github.com/mbleigh/acts-as-ta
 
 **Tagcloud:**
 
-- tags that 
+
+```
+@tags_most_used_200 = if params[:all_lang]
+                            ActsAsTaggableOn::Tag.with_published_profile.most_used(200)
+                          else
+                        ActsAsTaggableOn::Tag.with_published_profile.with_language(I18n.locale).most_used(200)
+                          end
+```
+
+
 
 
 
