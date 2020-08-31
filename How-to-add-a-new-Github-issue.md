@@ -20,8 +20,13 @@ Please focus on **‘who’**, **‘what’** and **‘why’**, not so much on 
 
 # Adding a bug
 Please include the following details:
-1.	Clear and concise description of what the bug is
-2.	Steps to reproduce the behavior
-3.	Expected behavior 
-4.	If possible, add screenshots to explain the problem
+1. Clear and concise description of what the bug is
+
+2. Steps to reproduce the behavior
+
+3. Expected behavior 
+
+4. If possible, add screenshots to explain the problem
+
+5. Add "bug" label to issue
 
