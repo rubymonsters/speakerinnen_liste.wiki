@@ -5,21 +5,21 @@ bundle exec rake elasticsearch:import:all
 We use the add-on Searchbox https://devcenter.heroku.com/articles/searchbox
 
 1) Heroku Maintenance Mode ON
-heroku maintenance:on --app speakerinnen-liste
+```heroku maintenance:on --app speakerinnen-liste```
 
-2) in Heroku einloggen
+2) Log in to Heroku
 —> delete Search Box add-on
 
-3) Reinstall Searchbox
-heroku addons:add searchbox:starter --es_version=6 --app speakerinnen-liste
+3) Reinstall Searchbox via heroku cli
+```heroku addons:add searchbox:starter --es_version=6 --app speakerinnen-liste```
 
-4) Check config vars & restart App
+4) Check config vars & restart app
 
 5) Go to heroku console
-Profile.__elasticsearch__.create_index! force: true
+```heroku run console Profile.__elasticsearch__.create_index! force: true --app speakerinnen-liste```
 
 6) Import Profiles
-heroku run rake RAILS_ENV=staging elasticsearch:import:all --app speakerinnen-liste
+```heroku run rake RAILS_ENV=staging elasticsearch:import:all --app speakerinnen-liste```
 
 7) Heroku Maintenance Mode OFF
-heroku maintenance:off --app speakerinnen-liste
+```heroku maintenance:off --app speakerinnen-liste```
