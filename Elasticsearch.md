@@ -19,7 +19,7 @@ We use the add-on Searchbox https://devcenter.heroku.com/articles/searchbox
 ```Profile.__elasticsearch__.create_index! force: true```
 
 6) Import Profiles
-```heroku run rake RAILS_ENV=staging elasticsearch:import:all --app speakerinnen-liste```
+```heroku run rake RAILS_ENV=production elasticsearch:import:all --app speakerinnen-liste```
 
 7) Heroku Maintenance Mode OFF
 ```heroku maintenance:off --app speakerinnen-liste```
