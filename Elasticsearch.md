@@ -16,7 +16,7 @@ We use the add-on Searchbox https://devcenter.heroku.com/articles/searchbox
 4) Check config vars & restart app
 
 5) Go to heroku console
-```heroku run console Profile.__elasticsearch__.create_index! force: true --app speakerinnen-liste```
+```Profile.__elasticsearch__.create_index! force: true```
 
 6) Import Profiles
 ```heroku run rake RAILS_ENV=staging elasticsearch:import:all --app speakerinnen-liste```
