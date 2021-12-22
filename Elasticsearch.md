@@ -11,7 +11,7 @@ We use the add-on Searchbox https://devcenter.heroku.com/articles/searchbox
 —> delete Search Box add-on
 
 3) Reinstall Searchbox via heroku cli
-```heroku addons:add searchbox:starter --es_version=6 --app speakerinnen-liste```
+```heroku addons:add searchbox:starter --es_version=6.8.22 --app speakerinnen-liste```
 
 4) Check config vars & restart app
 
