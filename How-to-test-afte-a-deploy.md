@@ -1,0 +1,10 @@
+- create a new profile
+- get an email
+- is not seen on the front page
+- admin can set it to active
+- is shown on the frontpage
+- can be edited
+- can be find in the search
+- the tags are there
+- is all properly translated in english 
+- can be removed
